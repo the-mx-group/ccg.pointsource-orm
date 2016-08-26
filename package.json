@@ -1,0 +1,28 @@
+{
+  "name": "ps-orm",
+  "version": "0.0.1",
+  "description": "PointSource ORM framework",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PointSource/ps-orm"
+  },
+  "keywords": [],
+  "author": "Mike Tabb",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/PointSource/ps-orm/issues"
+  },
+  "homepage": "https://github.com/PointSource/ps-orm",
+  "dependencies": {
+    "async": "^2.0.1",
+    "file": "^0.2.2",
+    "jsonpath-plus": "^0.15.0",
+    "lodash": "^4.15.0",
+    "node-uuid": "^1.4.7",
+    "path": "^0.12.7",
+    "shortid": "^2.2.6"
+  },
+  "devDependencies": {}
+}
