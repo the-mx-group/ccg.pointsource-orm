@@ -22,7 +22,8 @@
     "lodash": "^4.15.0",
     "node-uuid": "^1.4.7",
     "path": "^0.12.7",
-    "shortid": "^2.2.6"
+    "shortid": "^2.2.6",
+    "winston": "^2.2.0"
   },
   "devDependencies": {}
 }
