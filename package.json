@@ -17,6 +17,7 @@
   "homepage": "https://github.com/PointSource/ps-orm",
   "dependencies": {
     "async": "^2.0.1",
+    "deep-diff": "^0.3.4",
     "file": "^0.2.2",
     "jsonpath-plus": "^0.15.0",
     "lodash": "^4.15.0",
