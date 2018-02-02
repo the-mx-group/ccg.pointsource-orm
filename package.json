@@ -1,6 +1,6 @@
 {
   "name": "ps-orm",
-  "version": "0.0.27",
+  "version": "0.0.28",
   "description": "PointSource ORM framework",
   "main": "index.js",
   "scripts": {},

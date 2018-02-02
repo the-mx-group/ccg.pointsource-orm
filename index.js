@@ -1,6 +1,6 @@
 var winston = require('winston');
 
-winston.level = 'debug';
+winston.level = 'error';
 
 module.exports = require('./lib/orm');
 module.exports.FIELD_TYPES = require('./lib/ormConstants').FIELD_TYPES;
